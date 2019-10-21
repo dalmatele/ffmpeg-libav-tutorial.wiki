@@ -36,6 +36,10 @@ With MacOS > 10.15, you must run:
 
 `/configure --extra-cflags="-fno-stack-check"`
 
+This is an example how to build it on Macos 10.15:
+
+` ./configure --extra-cflags="-fno-stack-check" --enable-gpl --enable-libx264 --enable-libvpx --enable-libmp3lame`
+
 And build your example by this command:
 
 `make examples`
