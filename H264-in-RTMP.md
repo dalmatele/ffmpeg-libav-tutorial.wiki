@@ -55,3 +55,10 @@ Inter frame or I-frame:
 Is a frame that is created base on the key frame, it only contains the difference data with key frame
 
 You can see detail in [here](https://en.wikipedia.org/wiki/Inter_frame)
+
+## NAL unit type
+
+See [here](https://yumichan.net/video-processing/video-compression/introduction-to-h264-nal-unit/)
+
+## What is decode delay:
+
