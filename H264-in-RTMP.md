@@ -44,17 +44,7 @@ You can see detail in [here](https://stackoverflow.com/questions/25321904/sendin
 
 ## Frame type in H264
 
-Key frame:
-
-Is the base frame for I-frames.
-
-You can see detail [here](https://en.wikipedia.org/wiki/Key_frame)
-
-Inter frame or I-frame:
-
-Is a frame that is created base on the key frame, it only contains the difference data with key frame
-
-You can see detail in [here](https://en.wikipedia.org/wiki/Inter_frame)
+See detail in [here ](http://dranger.com/ffmpeg/tutorial05.html)
 
 ## NAL unit type
 
