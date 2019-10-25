@@ -41,3 +41,17 @@ flv[flv.length - 1] = 0
 ```
 Next step is package AMF video data into a RTMP message end send it.
 You can see detail in [here](https://stackoverflow.com/questions/25321904/sending-jcodec-h264-encoded-rtmp-message-to-wowza/27558544)
+
+## Frame type in H264
+
+Key frame:
+
+Is the base frame for I-frames.
+
+You can see detail [here](https://en.wikipedia.org/wiki/Key_frame)
+
+Inter frame or I-frame:
+
+Is a frame that is created base on the key frame, it only contains the difference data with key frame
+
+You can see detail in [here](https://en.wikipedia.org/wiki/Inter_frame)
