@@ -48,6 +48,10 @@ You can see detail in [here](https://stackoverflow.com/questions/25321904/sendin
 * **P-frames**: P-frames are "predicted" frames. When producing a P-frame, the encoder can look backwards to previous I or P-frames for redundant picture information. P-frames are more efficient than I-frames, but less efficient than B-frames.
 * **B-frames**: B-frames are bi-directional predicted frames. As you can see in Figure 5, this means that when producing B-frames, the encoder can look both forwards and backwards for redundant picture information. This makes B-frames the most efficient frame of the three. Note that B-frames are not available when producing using H.264's Baseline Profile.
 
+* **SPS**: unit contains parameters that apply to a series of consecutive coded video pictures, referred to as a “coded video sequence” in the h.264 standard
+
+* **PPS**: contains parameters that apply to the decoding of one or more individual pictures inside a coded video sequence
+
 ## NAL unit type
 
 See [here](https://yumichan.net/video-processing/video-compression/introduction-to-h264-nal-unit/)
