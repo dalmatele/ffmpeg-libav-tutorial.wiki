@@ -1,4 +1,4 @@
-##Annex B
+## Annex B
 ### Network Abstraction Layer Units
 
 The packets are called Network Abstraction Layer Units (NALU or NAL). Each packet can be individually parsed and processed.
