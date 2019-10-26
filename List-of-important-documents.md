@@ -5,3 +5,7 @@
 # H264 format:
 
 https://www.adobe.com/devnet/adobe-media-server/articles/h264_encoding.html
+
+# How to send H.264 through RTMP
+
+https://programmer.help/blogs/live-broadcast-of-h264-and-aac-using-librtmp.html
