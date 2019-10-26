@@ -1,3 +1,7 @@
 # Video file format spec
 
 [Adobe Video file format spec](https://www.adobe.com/content/dam/acom/en/devnet/flv/video_file_format_spec_v10.pdf) --> see VIDEODATA
+
+# H264 format:
+
+https://www.adobe.com/devnet/adobe-media-server/articles/h264_encoding.html
