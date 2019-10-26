@@ -44,7 +44,9 @@ You can see detail in [here](https://stackoverflow.com/questions/25321904/sendin
 
 ## Frame type in H264
 
-See detail in [here ](http://dranger.com/ffmpeg/tutorial05.html)
+* **I-frames**: Also known as key frames, I-frames are completely self-referential and don't use information from any other frames. These are the largest frames of the three, and the highest-quality, but the least efficient from a compression perspective.
+* **P-frames**: P-frames are "predicted" frames. When producing a P-frame, the encoder can look backwards to previous I or P-frames for redundant picture information. P-frames are more efficient than I-frames, but less efficient than B-frames.
+* **B-frames**: B-frames are bi-directional predicted frames. As you can see in Figure 5, this means that when producing B-frames, the encoder can look both forwards and backwards for redundant picture information. This makes B-frames the most efficient frame of the three. Note that B-frames are not available when producing using H.264's Baseline Profile.
 
 ## NAL unit type
 
