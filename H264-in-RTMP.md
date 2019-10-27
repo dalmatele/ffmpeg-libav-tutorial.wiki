@@ -56,5 +56,13 @@ You can see detail in [here](https://stackoverflow.com/questions/25321904/sendin
 
 See [here](https://yumichan.net/video-processing/video-compression/introduction-to-h264-nal-unit/)
 
+How to write a NAL into a chunk:
+
+This is format of a chunk <NAL size><NAL data>.
+
+NAL size = sizeof(NAL data)
+
+NAL size is a 4 byte component
+
 ## What is decode delay:
 
