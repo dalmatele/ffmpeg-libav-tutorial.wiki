@@ -113,3 +113,6 @@ https://wiki.multimedia.cx/index.php/MPEG-4_Audio
 
 https://stackoverflow.com/questions/3987850/mp4-atom-how-to-discriminate-the-audio-codec-is-it-aac-or-mp3
 
+Too to check AAC header:
+
+https://www.p23.nl/projects/aac-header/
