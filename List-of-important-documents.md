@@ -9,3 +9,7 @@ https://www.adobe.com/devnet/adobe-media-server/articles/h264_encoding.html
 # How to send H.264 through RTMP
 
 https://programmer.help/blogs/live-broadcast-of-h264-and-aac-using-librtmp.html
+
+# Multiplexing H264 with AAC
+
+http://facta.junis.ni.ac.rs/eae/fu2k93/9murugan.pdf
