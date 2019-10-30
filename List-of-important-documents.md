@@ -13,3 +13,7 @@ https://programmer.help/blogs/live-broadcast-of-h264-and-aac-using-librtmp.html
 # Multiplexing H264 with AAC
 
 http://facta.junis.ni.ac.rs/eae/fu2k93/9murugan.pdf
+
+# M3U8 Format
+
+https://developer.apple.com/documentation/http_live_streaming/example_playlists_for_http_live_streaming/video_on_demand_playlist_construction
