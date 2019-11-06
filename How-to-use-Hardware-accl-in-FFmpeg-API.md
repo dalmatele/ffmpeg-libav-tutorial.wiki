@@ -1,0 +1,1 @@
+This document will guide you how to use Hardware to accelerate with FFmpeg API
