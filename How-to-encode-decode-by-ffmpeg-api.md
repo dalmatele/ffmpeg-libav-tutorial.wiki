@@ -8,8 +8,8 @@ Another week another API landed in the tree and since I spent some time drafting
 
 Between theory and practice there is a bit of discussion and obviously the (lack) of time to implement, so here what is different from what I drafted originally:
 
-* Function Names: push got renamed to send and pull got renamed to receive.
-* No separated function to probe the process state, need_data and have_data are not here.
+* Function Names: **push** got renamed to **send** and **pull** got renamed to **receive**.
+* No separated function to probe the process state, **need_data** and **have_data** are not here.
 * No codecs ported to use the new API, so no actual asyncronicity for now.
 * Subtitles aren’t supported yet.
 ## New API
