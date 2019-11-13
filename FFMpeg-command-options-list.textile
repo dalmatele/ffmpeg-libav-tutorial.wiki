@@ -6,14 +6,20 @@ usage: ffmpeg [options] [[infile options] -i infile]… {[outfile options] outfi
 
 **Getting help:**
     -h — print basic options
+
     -h long — print more options
+
     -h full — print all options (including all format and codec specific options, very long)
     See man ffmpeg for detailed description of the options.
 
 **Print help / information / capabilities:**
+
 -L show license
+
 -h topic show help
+
 -? topic show help
+
 -help topic show help
 —help topic show help
 -version show version
